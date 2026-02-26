@@ -1,0 +1,10 @@
+# Ignore all files by default
+*
+
+# Allow the parser script
+!parser.py
+
+# Allow .gitignore itself
+!.gitignore
+!README.md
+
